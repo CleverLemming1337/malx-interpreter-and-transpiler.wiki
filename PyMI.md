@@ -3,4 +3,6 @@ It supports every command except `ext` (see Issue #3: https://github.com/CleverL
 
 It does also support comments starting with `//`, which aren‘t actually declared in HeyTomCat‘s definition, but it might be helpful in some cases.
 
+Please note that this is a prototype working with raw .malx files.
+
 *To be continued*
